@@ -1,5 +1,11 @@
 # calamus
 
+[![CI](https://github.com/timzifer/calamus/actions/workflows/ci.yml/badge.svg)](https://github.com/timzifer/calamus/actions/workflows/ci.yml)
+[![Go Reference](https://pkg.go.dev/badge/github.com/timzifer/calamus.svg)](https://pkg.go.dev/github.com/timzifer/calamus)
+[![Release](https://img.shields.io/github/v/release/timzifer/calamus?sort=semver)](https://github.com/timzifer/calamus/releases)
+[![Go version](https://img.shields.io/github/go-mod/go-version/timzifer/calamus)](go.mod)
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+
 Image encoders in pure Go that use all cores: each cuts the image into
 bands, encodes them concurrently and joins them into one ordinary file
 that any decoder reads. No cgo, every GOOS/GOARCH including `js/wasm`.
